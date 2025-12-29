@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.parquet
+*.zip
+*.pat
+metadata/manifest.json
+logs/
