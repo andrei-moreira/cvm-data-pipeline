@@ -1,7 +1,23 @@
+# --- Segurança (NUNCA envie isso) ---
 .env
-__pycache__/
-*.parquet
+auth.json
+secrets.py
+
+# --- Dados (O armazenamento real está no Synology, não no Git) ---
+data/
 *.zip
-*.pat
-metadata/manifest.json
-logs/
+*.csv
+*.parquet
+
+# --- Lixo do Python (Arquivos temporários do sistema) ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# --- Configurações de IDE ---
+.vscode/
+.idea/
+.DS_Store
